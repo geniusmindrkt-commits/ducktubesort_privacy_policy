@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Duck Tube Sort</title>
+  <style>
+    :root {
+      --bg-top: #eef8ff;
+      --bg-bottom: #f7f4ff;
+      --card-bg: #ffffff;
+      --ink: #1e2438;
+      --muted: #525d7a;
+      --border: #dce6f5;
+      --primary: #0b6bcb;
+      --primary-soft: #e7f2ff;
+      --accent: #f4b400;
+      --accent-soft: #fff8df;
+      --success: #1b7f4b;
+      --success-soft: #e8f7ee;
+      --shadow: 0 14px 36px rgba(15, 42, 92, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0d47a1 0%, #0288d1 60%, #00acc1 100%);
+      color: #ffffff;
+      padding: 48px 20px 64px;
+      text-align: center;
+    }
+
+    .hero-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.9rem, 4vw, 2.65rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0 auto;
+      max-width: 640px;
+      color: rgba(255, 255, 255, 0.92);
+      font-size: 1.02rem;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: -34px auto 56px;
+      padding: 0 18px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: clamp(22px, 4vw, 40px);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .meta-item {
+      background: var(--primary-soft);
+      border: 1px solid #cfe3fc;
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 3px;
+    }
+
+    .meta-value {
+      font-size: 0.92rem;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .highlight-box {
+      background: var(--success-soft);
+      border: 1px solid #b9e4cb;
+      border-left: 4px solid var(--success);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+    }
+
+    .toc {
+      background: #f8fafd;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 28px;
+    }
+
+    .toc-title {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 4px 20px;
+      font-size: 0.94rem;
+    }
+
+    .toc a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding-top: 8px;
+      margin-bottom: 26px;
+      border-top: 1px solid #eef2f8;
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h2 {
+      font-size: 1.28rem;
+      color: #103263;
+      margin: 18px 0 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--primary);
+      word-break: break-word;
+    }
+
+    .note-box {
+      background: var(--accent-soft);
+      border: 1px solid #f4dc8a;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 13px 16px;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #f3f7fc;
+      color: #143666;
+      font-weight: 700;
+    }
+
+    .contact-card {
+      background: #f4f8ff;
+      border: 1px solid #cfe0f9;
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 18px 36px;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 36px 16px 54px;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+
+      th, td {
+        padding: 8px 9px;
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="badge">Privacy Policy</div>
+      <h1>Duck Tube Sort</h1>
+      <p class="subtitle">
+        How we handle information, on-device game progress, and third-party advertisements in the Duck Tube Sort Android app.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <div class="meta-grid">
+        <div class="meta-item">
+          <span class="meta-label">Application</span>
+          <span class="meta-value">Duck Tube Sort</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Package Name</span>
+          <span class="meta-value">com.aistudio.ducksort.qtmkzx</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Effective Date</span>
+          <span class="meta-value">December 27, 2026</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Contact Email</span>
+          <span class="meta-value"><a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a></span>
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <strong>Summary:</strong> Duck Tube Sort does <strong>not</strong> require an account or sign-in, and we do <strong>not</strong> collect or store your personal information on our own servers. Your game progress is saved locally on your device. The app uses <strong>Google AdMob</strong> to display banner, interstitial, and optional rewarded video ads.
+      </div>
+
+      <nav class="toc" aria-label="Table of contents">
+        <p class="toc-title">Contents</p>
+        <ol>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#info-we-store">Data Stored on Your Device</a></li>
+          <li><a href="#advertising">Advertising &amp; Third-Party Services</a></li>
+          <li><a href="#permissions">Android Permissions</a></li>
+          <li><a href="#choices">Your Privacy Choices &amp; Data Deletion</a></li>
+          <li><a href="#children">Children's Privacy</a></li>
+          <li><a href="#security">Data Security</a></li>
+          <li><a href="#changes">Changes to This Policy</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ol>
+      </nav>
+
+      <section id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy describes how <strong>Duck Tube Sort</strong> (package name
+          <code>com.aistudio.ducksort.qtmkzx</code>) handles information when you install and play the mobile game on Android.
+          By using the app, you agree to the practices described in this policy.
+        </p>
+        <p>
+          We respect your privacy and designed Duck Tube Sort so you can play immediately without creating an account,
+          providing your name, email address, phone number, or signing in to any service.
+        </p>
+      </section>
+
+      <section id="info-we-store">
+        <h2>2. Data Stored on Your Device</h2>
+        <p>
+          We do not run any custom backend server to collect personal data. All gameplay progress and user preferences
+          are stored locally on your device using Android Jetpack DataStore Preferences:
+        </p>
+        <ul>
+          <li>Unlocked levels, star ratings, and best scores per level</li>
+          <li>In-game coin balance, Undo/Hint booster counts, and claimed milestone chests</li>
+          <li>Daily challenge progress, daily login streak status, and daily free gift/spin timestamps</li>
+          <li>Unlocked and equipped pool themes, tube skins, and duck skins</li>
+          <li>Tutorial completion status</li>
+          <li>App settings (sound effects, background music volume, vibration, colorblind symbols, and selected language: English or Hindi)</li>
+        </ul>
+        <div class="note-box">
+          <strong>Android Auto Backup:</strong> The app allows standard Android OS backup (<code>allowBackup="true"</code>).
+          Depending on your device settings, Android may automatically back up your local game preferences to your personal
+          Google account so they can be restored if you reinstall the app or switch devices. This backup is controlled solely
+          by your Android system settings.
+        </div>
+      </section>
+
+      <section id="advertising">
+        <h2>3. Advertising &amp; Third-Party Services</h2>
+        <p>
+          To keep Duck Tube Sort free to play, the app integrates the <strong>Google Mobile Ads SDK (Google AdMob)</strong>
+          to serve:
+        </p>
+        <ul>
+          <li><strong>Banner ads</strong> displayed on the Level Map screen</li>
+          <li><strong>Interstitial ads</strong> shown periodically after completing levels</li>
+          <li><strong>Rewarded video ads</strong> that you may optionally watch to earn in-game benefits (such as extra moves, a hint, an undo, or unlocking an extra tube)</li>
+        </ul>
+        <p>
+          When ads are requested or displayed, Google AdMob and its advertising partners may automatically collect and
+          process certain device and interaction information in accordance with their own privacy policies, including:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Device or other IDs (e.g., Android Advertising ID)</td>
+              <td>Ad delivery, frequency capping, personalization (where permitted), and measurement</td>
+            </tr>
+            <tr>
+              <td>IP address / approximate location</td>
+              <td>Serving regionally relevant ads, analytics, and fraud prevention</td>
+            </tr>
+            <tr>
+              <td>Device &amp; app diagnostics (OS version, device model, screen size, network status)</td>
+              <td>Compatibility, crash prevention, and ad performance measurement</td>
+            </tr>
+            <tr>
+              <td>Ad interactions (ad impressions, clicks, rewarded video completions)</td>
+              <td>Granting earned in-game rewards, reporting, and preventing invalid traffic</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          For more details on how Google collects and uses data from apps that use Google advertising services, please review:
+        </p>
+        <ul>
+          <li>
+            Google Privacy Policy:
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          </li>
+          <li>
+            How Google uses information from sites or apps that use its services:
+            <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+          </li>
+          <li>
+            Google AdMob &amp; Privacy:
+            <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Android Permissions</h2>
+        <p>Duck Tube Sort requests only the minimum network permissions required to load and display ads:</p>
+        <ul>
+          <li><code>android.permission.INTERNET</code> — Used to request and load advertisements from Google AdMob.</li>
+          <li><code>android.permission.ACCESS_NETWORK_STATE</code> — Used to check whether an internet connection is available before loading ads.</li>
+        </ul>
+        <p>
+          The app does <strong>not</strong> request access to your camera, microphone, precise location, contacts,
+          call logs, SMS, calendar, or personal photos/files.
+        </p>
+      </section>
+
+      <section id="choices">
+        <h2>5. Your Privacy Choices &amp; Data Deletion</h2>
+        <p>You have full control over your local data and advertising preferences:</p>
+        <ul>
+          <li>
+            <strong>Reset In-Game Progress:</strong> Open the app and go to <strong>Settings → Reset Progress</strong>
+            to clear your saved levels, coins, boosters, streaks, and unlocked cosmetics.
+          </li>
+          <li>
+            <strong>Delete All Local Data:</strong> You can permanently remove all locally stored app data at any time
+            via your device's <strong>Settings → Apps → Duck Tube Sort → Storage → Clear storage</strong>, or by uninstalling the app.
+          </li>
+          <li>
+            <strong>Manage Personalized Ads / Advertising ID:</strong> On Android, you can reset or delete your Advertising ID
+            and control ad personalization under <strong>Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong>,
+            depending on your Android version).
+          </li>
+        </ul>
+        <p>
+          Because we do not maintain user accounts or store personal information on our own servers, there is no separate
+          account deletion form required. If you have questions about data processed by Google AdMob, please review
+          Google's privacy controls linked above.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>6. Children's Privacy</h2>
+        <p>
+          Duck Tube Sort is a casual puzzle game and we do not knowingly collect personally identifiable information
+          directly from children under 13 (or the applicable age of digital consent in your jurisdiction).
+          If you are a parent or guardian and believe that personal information has been provided to us, please contact
+          us at <a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a> so we can take appropriate action.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>7. Data Security</h2>
+        <p>
+          All local game progress is protected by Android's application sandbox, which isolates app storage from other apps
+          on your device. Network communications performed by the Google Mobile Ads SDK are transmitted over encrypted
+          HTTPS connections. However, no method of electronic transmission or storage is 100% secure, and we cannot
+          guarantee absolute security.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>8. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app updates, new features (such as optional cloud
+          saves in the future), or legal and platform policy changes. Any updates will be posted on this page with an
+          updated Effective Date. We encourage you to review this page periodically.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>9. Contact Us</h2>
+        <p>
+          If you have any questions, concerns, or requests regarding this Privacy Policy or Duck Tube Sort, please contact us:
+        </p>
+        <div class="contact-card">
+          <strong>App:</strong> Duck Tube Sort (<code>com.aistudio.ducksort.qtmkzx</code>)<br />
+          <strong>Email:</strong> <a href="mailto:geniusmindrkt@gmail.com">geniusmindrkt@gmail.com</a>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Duck Tube Sort. All rights reserved.
+  </footer>
+</body>
+</html>
